@@ -1,0 +1,501 @@
+﻿特征,输入电影ID,输入电影,算法,排名,推荐电影ID,推荐电影,推荐电影类型,相似度,距离,最高分并列数量
+剧情简介,1760,Agony,Cosine,1,8935,That Lady in Ermine,Comedy | Romance | Fantasy | Music,0.21588090062141418,,1
+剧情简介,1760,Agony,Cosine,2,14721,Maria and Napoleon,Comedy | History,0.15395376086235046,,1
+剧情简介,1760,Agony,Cosine,3,8822,The Rooster,Drama | Romance | Comedy,0.14092884957790375,,1
+剧情简介,1760,Agony,Cosine,4,18779,Hurricane,Drama | Action | Romance,0.13493239879608154,,1
+剧情简介,1760,Agony,Cosine,5,12430,The Love Object,Horror,0.13295529782772064,,1
+剧情简介,1760,Agony,Cosine,6,19637,Zum Attentat gegen das österreichische Thronfolgerpaar,Documentary,0.12369775772094727,,1
+剧情简介,1760,Agony,Cosine,7,7105,"Sex, Secrets & Betrayals",Thriller,0.12099049985408783,,1
+剧情简介,1760,Agony,Cosine,8,8913,Dance with a Stranger,Drama | Crime,0.11751300096511841,,1
+剧情简介,1760,Agony,Cosine,9,9225,Possession,Horror,0.11743565648794174,,1
+剧情简介,1760,Agony,Cosine,10,6814,The Trumpeter,Drama,0.11285293102264404,,1
+剧情简介,1760,Agony,Jaccard,1,8822,The Rooster,Drama | Romance | Comedy,0.11627907305955887,,1
+剧情简介,1760,Agony,Jaccard,2,8935,That Lady in Ermine,Comedy | Romance | Fantasy | Music,0.09090909361839294,,1
+剧情简介,1760,Agony,Jaccard,3,2209,I Think I Do,TV Movie | Comedy,0.0833333358168602,,1
+剧情简介,1760,Agony,Jaccard,4,18779,Hurricane,Drama | Action | Romance,0.07999999821186066,,1
+剧情简介,1760,Agony,Jaccard,5,14357,La Galette du roi,Comedy,0.07352941483259201,,1
+剧情简介,1760,Agony,Jaccard,6,8913,Dance with a Stranger,Drama | Crime,0.072727270424366,,1
+剧情简介,1760,Agony,Jaccard,7,9225,Possession,Horror,0.07017543911933899,,1
+剧情简介,1760,Agony,Jaccard,8,14721,Maria and Napoleon,Comedy | History,0.06779661029577255,,1
+剧情简介,1760,Agony,Jaccard,9,19637,Zum Attentat gegen das österreichische Thronfolgerpaar,Documentary,0.06779661029577255,,1
+剧情简介,1760,Agony,Jaccard,10,7767,Mônica e Cebolinha no Mundo de Romeu e Julieta,Comedy | Fantasy,0.0634920671582222,,1
+剧情简介,1760,Agony,Dice,1,8822,The Rooster,Drama | Romance | Comedy,0.2083333283662796,,1
+剧情简介,1760,Agony,Dice,2,8935,That Lady in Ermine,Comedy | Romance | Fantasy | Music,0.1666666716337204,,1
+剧情简介,1760,Agony,Dice,3,2209,I Think I Do,TV Movie | Comedy,0.1538461595773697,,1
+剧情简介,1760,Agony,Dice,4,18779,Hurricane,Drama | Action | Romance,0.14814814925193787,,1
+剧情简介,1760,Agony,Dice,5,14357,La Galette du roi,Comedy,0.13698630034923553,,1
+剧情简介,1760,Agony,Dice,6,8913,Dance with a Stranger,Drama | Crime,0.1355932205915451,,1
+剧情简介,1760,Agony,Dice,7,9225,Possession,Horror,0.13114753365516663,,1
+剧情简介,1760,Agony,Dice,8,14721,Maria and Napoleon,Comedy | History,0.1269841343164444,,1
+剧情简介,1760,Agony,Dice,9,19637,Zum Attentat gegen das österreichische Thronfolgerpaar,Documentary,0.1269841343164444,,1
+剧情简介,1760,Agony,Dice,10,7767,Mônica e Cebolinha no Mundo de Romeu e Julieta,Comedy | Fantasy,0.11940298229455948,,1
+剧情简介,1760,Agony,Euclidean,1,8935,That Lady in Ermine,Comedy | Romance | Fantasy | Music,0.4439919590950012,1.2522932291030884,1
+剧情简介,1760,Agony,Euclidean,2,14721,Maria and Napoleon,Comedy | History,0.4346305727958679,1.3008044958114624,1
+剧情简介,1760,Agony,Euclidean,3,8822,The Rooster,Drama | Romance | Comedy,0.4327544867992401,1.3107792139053345,1
+剧情简介,1760,Agony,Euclidean,4,18779,Hurricane,Drama | Action | Romance,0.43190088868141174,1.3153460025787354,1
+剧情简介,1760,Agony,Euclidean,5,12430,The Love Object,Horror,0.43162083625793457,1.3168482780456543,1
+剧情简介,1760,Agony,Euclidean,6,19637,Zum Attentat gegen das österreichische Thronfolgerpaar,Documentary,0.43031856417655945,1.323859691619873,1
+剧情简介,1760,Agony,Euclidean,7,7105,"Sex, Secrets & Betrayals",Thriller,0.4299405515193939,1.325903058052063,1
+剧情简介,1760,Agony,Euclidean,8,8913,Dance with a Stranger,Drama | Crime,0.4294567406177521,1.3285232782363892,1
+剧情简介,1760,Agony,Euclidean,9,9225,Possession,Horror,0.4294460117816925,1.32858145236969,1
+剧情简介,1760,Agony,Euclidean,10,6814,The Trumpeter,Drama,0.42881160974502563,1.3320263624191284,1
+剧情简介,1760,Agony,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.13711402147999935,6.293200135231018,1
+剧情简介,1760,Agony,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.12123160417009961,7.248674154281616,1
+剧情简介,1760,Agony,Manhattan,3,2710,Florjan junak učenjak,Animation,0.1159290792103342,7.625963449478149,1
+剧情简介,1760,Agony,Manhattan,4,8822,The Rooster,Drama | Romance | Comedy,0.11290554158123235,7.856961190700531,1
+剧情简介,1760,Agony,Manhattan,5,9240,Gupt Gyaan,Romance | Comedy | Drama,0.10793997994170686,8.264407873153687,1
+剧情简介,1760,Agony,Manhattan,6,11416,How to Vanish Completely,Drama,0.10783305085127046,8.273594617843628,1
+剧情简介,1760,Agony,Manhattan,7,1567,An Eye for Annai,Animation,0.10733413388796373,8.31670069694519,1
+剧情简介,1760,Agony,Manhattan,8,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.10711503325867151,8.335757732391357,1
+剧情简介,1760,Agony,Manhattan,9,3916,El juego de la venganza,Thriller | Drama | Mystery,0.10665763422846525,8.375793933868408,1
+剧情简介,1760,Agony,Manhattan,10,1231,The Metropolitan Opera: Götterdämmerung,Fantasy | Music,0.10653404029911721,8.386671125888824,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,1,3510,The Eyes Have It,Comedy,0.13129837810993195,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,2,7715,The Show Girl,Drama | Romance,0.12305967509746552,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,3,3393,Doctor Who: The Daleks,Drama | Adventure | Science Fiction,0.10691288858652115,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,4,17804,The Damned Thing,Horror | Drama | TV Movie,0.09792510420084,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,5,17582,Doctor Who: Terror of the Autons,Adventure | Science Fiction | Drama,0.09594227373600006,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,6,5529,Doctor Who: The Massacre of St Bartholomew's Eve,TV Movie | Drama | Action | History | Science Fiction | Adventure,0.09245830029249191,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,7,10503,Dead End Creek,Family,0.08723460137844086,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,8,9959,Gun,Action | Crime,0.08427820354700089,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,9,1556,Scared to Death,Thriller | Mystery | Comedy | Horror,0.08404798805713654,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Cosine,10,9560,Samaya,Drama,0.08209389448165894,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,1,9959,Gun,Action | Crime,0.08955223858356476,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,2,3510,The Eyes Have It,Comedy,0.0892857164144516,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,3,10503,Dead End Creek,Family,0.08888889104127884,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,4,19657,Kofi Café,Animation,0.06976744532585144,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,5,5570,Les Petits Chats,Documentary,0.06976744532585144,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,6,3123,The Sunset Boys,Drama | Crime | Comedy,0.06976744532585144,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,7,17172,La Visita del Cangrejo,Drama,0.06896551698446274,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,8,11676,Hello Paris,Animation,0.06666667014360428,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,9,4955,Capone's Lost Treasure,Crime | Comedy,0.06451612710952759,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Jaccard,10,2507,Bahía Blanca,Drama,0.06382978707551956,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,1,9959,Gun,Action | Crime,0.16438356041908264,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,2,3510,The Eyes Have It,Comedy,0.16393442451953888,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,3,10503,Dead End Creek,Family,0.16326530277729034,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,4,19657,Kofi Café,Animation,0.1304347813129425,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,5,5570,Les Petits Chats,Documentary,0.1304347813129425,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,6,3123,The Sunset Boys,Drama | Crime | Comedy,0.1304347813129425,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,7,17172,La Visita del Cangrejo,Drama,0.12903225421905518,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,8,11676,Hello Paris,Animation,0.125,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,9,4955,Capone's Lost Treasure,Crime | Comedy,0.12121212482452393,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Dice,10,2507,Bahía Blanca,Drama,0.11999999731779099,,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,1,3510,The Eyes Have It,Comedy,0.43138667941093445,1.318105936050415,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,2,7715,The Show Girl,Drama | Romance,0.4302293658256531,1.3243415355682373,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,3,3393,Doctor Who: The Daleks,Drama | Adventure | Science Fiction,0.42799457907676697,1.3364782333374023,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,4,17804,The Damned Thing,Horror | Drama | TV Movie,0.42676928639411926,1.343186378479004,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,5,17582,Doctor Who: Terror of the Autons,Adventure | Science Fiction | Drama,0.42650076746940613,1.344661831855774,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,6,5529,Doctor Who: The Massacre of St Bartholomew's Eve,TV Movie | Drama | Action | History | Science Fiction | Adventure,0.42603036761283875,1.3472503423690796,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,7,10503,Dead End Creek,Family,0.4253288507461548,1.3511220216751099,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,8,9959,Gun,Action | Crime,0.42493370175361633,1.3533083200454712,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,9,1556,Scared to Death,Thriller | Mystery | Comedy | Horror,0.4249029755592346,1.3534785509109497,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Euclidean,10,9560,Samaya,Drama,0.4246426224708557,1.3549214601516724,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.1455379516400364,5.871060013771057,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.12777047870824573,6.826534032821655,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,3,2710,Florjan junak učenjak,Animation,0.12189438509539084,7.2038233280181885,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,4,68,Kim Heesun,Drama,0.11661234320791491,7.575421541929245,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,5,16182,Propaganda Ana,Drama,0.11396754282579105,7.774428009986877,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,6,9240,Gupt Gyaan,Romance | Comedy | Drama,0.11309315981846978,7.842267751693726,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,7,11416,How to Vanish Completely,Drama,0.11297578272684541,7.851454496383667,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,8,1567,An Eye for Annai,Animation,0.11242826348905342,7.8945605754852295,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,9,8547,Afonso Padilha: Gerações,Comedy,0.11233885220218076,7.901639819145203,1
+剧情简介,15516,Doctor Who: Mawdryn Undead,Manhattan,10,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.11218789538084174,7.9136176109313965,1
+剧情简介,1838,The Last Race,Cosine,1,10829,Short Track,Action | Drama,0.16176339983940125,,1
+剧情简介,1838,The Last Race,Cosine,2,14567,Ainur,Drama,0.13376742601394653,,1
+剧情简介,1838,The Last Race,Cosine,3,1565,Where They Raced,Documentary,0.1324388086795807,,1
+剧情简介,1838,The Last Race,Cosine,4,13610,Beijing Taxi,Documentary,0.11887490004301071,,1
+剧情简介,1838,The Last Race,Cosine,5,5766,Hot Wheels AcceleRacers: Ignition,Animation | Science Fiction | Family | Action,0.11347992718219757,,1
+剧情简介,1838,The Last Race,Cosine,6,16382,Ray's Place,Documentary,0.10906485468149185,,1
+剧情简介,1838,The Last Race,Cosine,7,18589,Corpus Peccati,Horror,0.09606004506349564,,1
+剧情简介,1838,The Last Race,Cosine,8,9902,Wrecks,Drama,0.0936511978507042,,1
+剧情简介,1838,The Last Race,Cosine,9,12508,La Presidentessa,Comedy,0.09154173731803894,,1
+剧情简介,1838,The Last Race,Cosine,10,19236,Dalmas,Drama,0.08942867815494537,,1
+剧情简介,1838,The Last Race,Jaccard,1,14218,Maineland,Documentary,0.0746268630027771,,2
+剧情简介,1838,The Last Race,Jaccard,2,16382,Ray's Place,Documentary,0.0746268630027771,,2
+剧情简介,1838,The Last Race,Jaccard,3,13610,Beijing Taxi,Documentary,0.07228915393352509,,2
+剧情简介,1838,The Last Race,Jaccard,4,10829,Short Track,Action | Drama,0.06493506580591202,,2
+剧情简介,1838,The Last Race,Jaccard,5,3229,Little Chenier,Drama,0.0625,,2
+剧情简介,1838,The Last Race,Jaccard,6,14567,Ainur,Drama,0.06172839552164078,,2
+剧情简介,1838,The Last Race,Jaccard,7,12459,Out of Control,Thriller,0.06060606241226196,,2
+剧情简介,1838,The Last Race,Jaccard,8,7482,Outside Chance,Drama | Crime | TV Movie | Thriller,0.06060606241226196,,2
+剧情简介,1838,The Last Race,Jaccard,9,4377,Rock in the Red Zone,Music | Documentary,0.0602409653365612,,2
+剧情简介,1838,The Last Race,Jaccard,10,19117,In the Dark,Drama,0.05882352963089943,,2
+剧情简介,1838,The Last Race,Dice,1,14218,Maineland,Documentary,0.1388888955116272,,2
+剧情简介,1838,The Last Race,Dice,2,16382,Ray's Place,Documentary,0.1388888955116272,,2
+剧情简介,1838,The Last Race,Dice,3,13610,Beijing Taxi,Documentary,0.13483145833015442,,2
+剧情简介,1838,The Last Race,Dice,4,10829,Short Track,Action | Drama,0.12195122241973877,,2
+剧情简介,1838,The Last Race,Dice,5,3229,Little Chenier,Drama,0.11764705926179886,,2
+剧情简介,1838,The Last Race,Dice,6,14567,Ainur,Drama,0.11627907305955887,,2
+剧情简介,1838,The Last Race,Dice,7,12459,Out of Control,Thriller,0.11428571492433548,,2
+剧情简介,1838,The Last Race,Dice,8,7482,Outside Chance,Drama | Crime | TV Movie | Thriller,0.11428571492433548,,2
+剧情简介,1838,The Last Race,Dice,9,4377,Rock in the Red Zone,Music | Documentary,0.11363636702299118,,2
+剧情简介,1838,The Last Race,Dice,10,19117,In the Dark,Drama,0.1111111119389534,,2
+剧情简介,1838,The Last Race,Euclidean,1,10829,Short Track,Action | Drama,0.43577030301094055,1.2947869300842285,1
+剧情简介,1838,The Last Race,Euclidean,2,14567,Ainur,Drama,0.4317358136177063,1.316231369972229,1
+剧情简介,1838,The Last Race,Euclidean,3,1565,Where They Raced,Documentary,0.43154779076576233,1.3172404766082764,1
+剧情简介,1838,The Last Race,Euclidean,4,13610,Beijing Taxi,Documentary,0.42964595556259155,1.3274977207183838,1
+剧情简介,1838,The Last Race,Euclidean,5,5766,Hot Wheels AcceleRacers: Ignition,Animation | Science Fiction | Family | Action,0.4288981854915619,1.3315556049346924,1
+剧情简介,1838,The Last Race,Euclidean,6,16382,Ray's Place,Documentary,0.42828992009162903,1.3348671197891235,1
+剧情简介,1838,The Last Race,Euclidean,7,18589,Corpus Peccati,Horror,0.42651668190956116,1.344574213027954,1
+剧情简介,1838,The Last Race,Euclidean,8,9902,Wrecks,Drama,0.4261912405490875,1.3463646173477173,1
+剧情简介,1838,The Last Race,Euclidean,9,12508,La Presidentessa,Comedy,0.4259069859981537,1.3479304313659668,1
+剧情简介,1838,The Last Race,Euclidean,10,19236,Dalmas,Drama,0.42562296986579895,1.3494971990585327,1
+剧情简介,1838,The Last Race,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.11941748591426357,7.373983025550842,1
+剧情简介,1838,The Last Race,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.10718737384386773,8.32945704460144,1
+剧情简介,1838,The Last Race,Manhattan,3,2710,Florjan junak učenjak,Animation,0.10302113241591239,8.706746339797974,1
+剧情简介,1838,The Last Race,Manhattan,4,9240,Gupt Gyaan,Romance | Comedy | Drama,0.09666327309601386,9.34519076347351,1
+剧情简介,1838,The Last Race,Manhattan,5,11416,How to Vanish Completely,Drama,0.09657751025704772,9.354377508163452,1
+剧情简介,1838,The Last Race,Manhattan,6,1567,An Eye for Annai,Animation,0.0961771174349161,9.397483587265015,1
+剧情简介,1838,The Last Race,Manhattan,7,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.0960011616351498,9.416540622711182,1
+剧情简介,1838,The Last Race,Manhattan,8,3916,El juego de la venganza,Thriller | Drama | Mystery,0.0956335918354076,9.456576824188232,1
+剧情简介,1838,The Last Race,Manhattan,9,2815,The Flight from the Netherlands to the Indies,Documentary,0.0954502630825028,9.47666049003601,1
+剧情简介,1838,The Last Race,Manhattan,10,1527,Silent Cradle,Mystery | Drama | Crime,0.0953132937227815,9.491715908050537,1
+剧情简介,13342,Ahmed Notredame,Cosine,1,11676,Hello Paris,Animation,0.21137163043022156,,1
+剧情简介,13342,Ahmed Notredame,Cosine,2,6937,Dead Connection,Thriller | Drama,0.12166526913642883,,1
+剧情简介,13342,Ahmed Notredame,Cosine,3,10949,Void,Action | Thriller | Science Fiction,0.09665839374065399,,1
+剧情简介,13342,Ahmed Notredame,Cosine,4,6090,The Cursed: Dead Man's Prey,Horror | Thriller | Mystery,0.09455682337284088,,1
+剧情简介,13342,Ahmed Notredame,Cosine,5,17079,Low Blow,Drama | Action,0.08470840752124786,,1
+剧情简介,13342,Ahmed Notredame,Cosine,6,2785,La última gira,Music | Drama,0.07570572942495346,,1
+剧情简介,13342,Ahmed Notredame,Cosine,7,11558,Spreading Ground,Mystery | Drama,0.07396665215492249,,1
+剧情简介,13342,Ahmed Notredame,Cosine,8,15791,Den Forsvundne,Mystery | Thriller | Horror,0.06839874386787415,,1
+剧情简介,13342,Ahmed Notredame,Cosine,9,11700,Dear Ones,Drama,0.0676141083240509,,1
+剧情简介,13342,Ahmed Notredame,Cosine,10,1159,Shanaya - An Unsolved Mystery,Mystery | Crime | Drama,0.06663317233324051,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,1,6937,Dead Connection,Thriller | Drama,0.095238097012043,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,2,6090,The Cursed: Dead Man's Prey,Horror | Thriller | Mystery,0.06756756454706192,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,3,17079,Low Blow,Drama | Action,0.06666667014360428,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,4,10949,Void,Action | Thriller | Science Fiction,0.06666667014360428,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,5,9956,Cursed Seat,Crime | Horror | Thriller,0.06557376682758331,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,6,2785,La última gira,Music | Drama,0.0625,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,7,17185,It’s Nice in Here,Animation | Drama,0.06060606241226196,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,8,1176,Deep Red,Thriller | Science Fiction | TV Movie,0.05797101557254791,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,9,4665,Hypnosis,Horror | Thriller,0.05681818351149559,,1
+剧情简介,13342,Ahmed Notredame,Jaccard,10,19590,Poklad byzantského kupce,Comedy | Crime,0.05376344174146652,,1
+剧情简介,13342,Ahmed Notredame,Dice,1,6937,Dead Connection,Thriller | Drama,0.17391304671764374,,1
+剧情简介,13342,Ahmed Notredame,Dice,2,6090,The Cursed: Dead Man's Prey,Horror | Thriller | Mystery,0.1265822798013687,,1
+剧情简介,13342,Ahmed Notredame,Dice,3,17079,Low Blow,Drama | Action,0.125,,1
+剧情简介,13342,Ahmed Notredame,Dice,4,10949,Void,Action | Thriller | Science Fiction,0.125,,1
+剧情简介,13342,Ahmed Notredame,Dice,5,9956,Cursed Seat,Crime | Horror | Thriller,0.1230769231915474,,1
+剧情简介,13342,Ahmed Notredame,Dice,6,2785,La última gira,Music | Drama,0.11764705926179886,,1
+剧情简介,13342,Ahmed Notredame,Dice,7,17185,It’s Nice in Here,Animation | Drama,0.11428571492433548,,1
+剧情简介,13342,Ahmed Notredame,Dice,8,1176,Deep Red,Thriller | Science Fiction | TV Movie,0.10958904027938843,,1
+剧情简介,13342,Ahmed Notredame,Dice,9,4665,Hypnosis,Horror | Thriller,0.10752688348293304,,1
+剧情简介,13342,Ahmed Notredame,Dice,10,19590,Poklad byzantského kupce,Comedy | Crime,0.10204081982374191,,1
+剧情简介,13342,Ahmed Notredame,Euclidean,1,11676,Hello Paris,Animation,0.4432842433452606,1.255888819694519,1
+剧情简介,13342,Ahmed Notredame,Euclidean,2,6937,Dead Connection,Thriller | Drama,0.4300346374511719,1.3253941535949707,1
+剧情简介,13342,Ahmed Notredame,Euclidean,3,10949,Void,Action | Thriller | Science Fiction,0.4265976548194885,1.344129204750061,1
+剧情简介,13342,Ahmed Notredame,Euclidean,4,6090,The Cursed: Dead Man's Prey,Horror | Thriller | Mystery,0.42631348967552185,1.3456918001174927,1
+剧情简介,13342,Ahmed Notredame,Euclidean,5,17079,Low Blow,Drama | Action,0.42499107122421265,1.3529905080795288,1
+剧情简介,13342,Ahmed Notredame,Euclidean,6,2785,La última gira,Music | Drama,0.42379558086395264,1.3596280813217163,1
+剧情简介,13342,Ahmed Notredame,Euclidean,7,11558,Spreading Ground,Mystery | Drama,0.4235661029815674,1.3609066009521484,1
+剧情简介,13342,Ahmed Notredame,Euclidean,8,15791,Den Forsvundne,Mystery | Thriller | Horror,0.42283448576927185,1.3649917840957642,1
+剧情简介,13342,Ahmed Notredame,Euclidean,9,11700,Dear Ones,Drama,0.4227317273616791,1.3655664920806885,1
+剧情简介,13342,Ahmed Notredame,Euclidean,10,1159,Shanaya - An Unsolved Mystery,Mystery | Crime | Drama,0.42260342836380005,1.3662846088409424,1
+剧情简介,13342,Ahmed Notredame,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.12479631876947728,7.0130568742752075,1
+剧情简介,13342,Ahmed Notredame,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.11150098181009548,7.968530893325806,1
+剧情简介,13342,Ahmed Notredame,Manhattan,3,2710,Florjan junak učenjak,Animation,0.10699970466242292,8.345820188522339,1
+剧情简介,13342,Ahmed Notredame,Manhattan,4,1527,Silent Cradle,Mystery | Drama | Crime,0.10068630815778838,8.931836992502213,1
+剧情简介,13342,Ahmed Notredame,Manhattan,5,9240,Gupt Gyaan,Romance | Comedy | Drama,0.10015760187067659,8.984264612197876,1
+剧情简介,13342,Ahmed Notredame,Manhattan,6,11416,How to Vanish Completely,Drama,0.10006552934395052,8.993451356887817,1
+剧情简介,13342,Ahmed Notredame,Manhattan,7,1567,An Eye for Annai,Animation,0.09963575721832377,9.03655743598938,1
+剧情简介,13342,Ahmed Notredame,Manhattan,8,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.09944693114882708,9.055614471435547,1
+剧情简介,13342,Ahmed Notredame,Manhattan,9,3916,El juego de la venganza,Thriller | Drama | Mystery,0.09905255563993279,9.095650672912598,1
+剧情简介,13342,Ahmed Notredame,Manhattan,10,2815,The Flight from the Netherlands to the Indies,Documentary,0.0988558978035147,9.115734338760376,1
+剧情简介,8849,The Killing Angels,Cosine,1,13109,The Sidewalks of Saturn,Music | Drama,0.12234824150800705,,1
+剧情简介,8849,The Killing Angels,Cosine,2,7619,Sweet Degeneration,Drama,0.10527962446212769,,1
+剧情简介,8849,The Killing Angels,Cosine,3,6769,The Art of Fallism,Documentary,0.1024254709482193,,1
+剧情简介,8849,The Killing Angels,Cosine,4,7697,Kagemusha,Action | Drama | War | History,0.09990669786930084,,1
+剧情简介,8849,The Killing Angels,Cosine,5,13558,Sumodo: The Successors of Samurai,Documentary,0.0976572036743164,,1
+剧情简介,8849,The Killing Angels,Cosine,6,7684,The Girlfriend,Drama,0.08977565169334412,,1
+剧情简介,8849,The Killing Angels,Cosine,7,7617,Triangle: The Dark Side,Thriller | Drama | Action | Romance,0.08278951048851013,,1
+剧情简介,8849,The Killing Angels,Cosine,8,13707,The Contractor,Thriller | Action,0.07771667838096619,,1
+剧情简介,8849,The Killing Angels,Cosine,9,7678,Mortal Kombat: Annihilation,Fantasy | Action | Science Fiction,0.07649308443069458,,1
+剧情简介,8849,The Killing Angels,Cosine,10,10056,Kill The Monster,Fantasy,0.07485248148441315,,1
+剧情简介,8849,The Killing Angels,Jaccard,1,13109,The Sidewalks of Saturn,Music | Drama,0.0833333358168602,,1
+剧情简介,8849,The Killing Angels,Jaccard,2,7684,The Girlfriend,Drama,0.0625,,1
+剧情简介,8849,The Killing Angels,Jaccard,3,7617,Triangle: The Dark Side,Thriller | Drama | Action | Romance,0.0602409653365612,,1
+剧情简介,8849,The Killing Angels,Jaccard,4,6769,The Art of Fallism,Documentary,0.05882352963089943,,1
+剧情简介,8849,The Killing Angels,Jaccard,5,13558,Sumodo: The Successors of Samurai,Documentary,0.05797101557254791,,1
+剧情简介,8849,The Killing Angels,Jaccard,6,13707,The Contractor,Thriller | Action,0.05714285746216774,,1
+剧情简介,8849,The Killing Angels,Jaccard,7,10181,Far Cry,Thriller | Science Fiction | Action,0.054054055362939835,,1
+剧情简介,8849,The Killing Angels,Jaccard,8,15030,Jeet Ki Zid,Drama,0.05263157933950424,,1
+剧情简介,8849,The Killing Angels,Jaccard,9,18702,War of Traps,Drama | Mystery,0.0520833320915699,,1
+剧情简介,8849,The Killing Angels,Jaccard,10,18997,The Coalition,Romance | Drama,0.050847455859184265,,1
+剧情简介,8849,The Killing Angels,Dice,1,13109,The Sidewalks of Saturn,Music | Drama,0.1538461595773697,,1
+剧情简介,8849,The Killing Angels,Dice,2,7684,The Girlfriend,Drama,0.11764705926179886,,1
+剧情简介,8849,The Killing Angels,Dice,3,7617,Triangle: The Dark Side,Thriller | Drama | Action | Romance,0.11363636702299118,,1
+剧情简介,8849,The Killing Angels,Dice,4,6769,The Art of Fallism,Documentary,0.1111111119389534,,1
+剧情简介,8849,The Killing Angels,Dice,5,13558,Sumodo: The Successors of Samurai,Documentary,0.10958904027938843,,1
+剧情简介,8849,The Killing Angels,Dice,6,13707,The Contractor,Thriller | Action,0.10810811072587967,,1
+剧情简介,8849,The Killing Angels,Dice,7,10181,Far Cry,Thriller | Science Fiction | Action,0.10256410390138626,,1
+剧情简介,8849,The Killing Angels,Dice,8,15030,Jeet Ki Zid,Drama,0.10000000149011612,,1
+剧情简介,8849,The Killing Angels,Dice,9,18702,War of Traps,Drama | Mystery,0.09900990128517151,,1
+剧情简介,8849,The Killing Angels,Dice,10,18997,The Coalition,Romance | Drama,0.09677419066429138,,1
+剧情简介,8849,The Killing Angels,Euclidean,1,13109,The Sidewalks of Saturn,Music | Drama,0.4301299750804901,1.3248786926269531,1
+剧情简介,8849,The Killing Angels,Euclidean,2,7619,Sweet Degeneration,Drama,0.4277709126472473,1.3376997709274292,1
+剧情简介,8849,The Killing Angels,Euclidean,3,6769,The Art of Fallism,Documentary,0.42738112807273865,1.3398317098617554,1
+剧情简介,8849,The Killing Angels,Euclidean,4,7697,Kagemusha,Action | Drama | War | History,0.427038311958313,1.3417103290557861,1
+剧情简介,8849,The Killing Angels,Euclidean,5,13558,Sumodo: The Successors of Samurai,Documentary,0.42673298716545105,1.3433858156204224,1
+剧情简介,8849,The Killing Angels,Euclidean,6,7684,The Girlfriend,Drama,0.4256695806980133,1.3492400646209717,1
+剧情简介,8849,The Killing Angels,Euclidean,7,7617,Triangle: The Dark Side,Thriller | Drama | Action | Romance,0.42473524808883667,1.3544079065322876,1
+剧情简介,8849,The Killing Angels,Euclidean,8,13707,The Contractor,Thriller | Action,0.4240615665912628,1.358148217201233,1
+剧情简介,8849,The Killing Angels,Euclidean,9,7678,Mortal Kombat: Annihilation,Fantasy | Action | Science Fiction,0.42389965057373047,1.359048843383789,1
+剧情简介,8849,The Killing Angels,Euclidean,10,10056,Kill The Monster,Fantasy,0.42368295788764954,1.360255479812622,1
+剧情简介,8849,The Killing Angels,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.11936641971077712,7.377565503120422,1
+剧情简介,8849,The Killing Angels,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.10714623008125689,8.33303952217102,1
+剧情简介,8849,The Killing Angels,Manhattan,3,2710,Florjan junak učenjak,Animation,0.10298312434193115,8.710328817367554,1
+剧情简介,8849,The Killing Angels,Manhattan,4,9240,Gupt Gyaan,Romance | Comedy | Drama,0.09662981077158149,9.34877324104309,1
+剧情简介,8849,The Killing Angels,Manhattan,5,11416,How to Vanish Completely,Drama,0.09654410727376739,9.357959985733032,1
+剧情简介,8849,The Killing Angels,Manhattan,6,15173,The Judgment of Paris,Fantasy,0.09650154758115158,9.36252811551094,1
+剧情简介,8849,The Killing Angels,Manhattan,7,1567,An Eye for Annai,Animation,0.09614399079541879,9.401066064834595,1
+剧情简介,8849,The Killing Angels,Manhattan,8,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.09596815607418839,9.420123100280762,1
+剧情简介,8849,The Killing Angels,Manhattan,9,3916,El juego de la venganza,Thriller | Drama | Mystery,0.09560083849124092,9.460159301757812,1
+剧情简介,8849,The Killing Angels,Manhattan,10,2815,The Flight from the Netherlands to the Indies,Documentary,0.09541763517229494,9.48024296760559,1
+剧情简介,8748,PROBE: When to Die,Cosine,1,5481,Only Two Can Play,Comedy,0.10015397518873215,,1
+剧情简介,8748,PROBE: When to Die,Cosine,2,4,Egypt's Lost Cities,History | Documentary,0.08248188346624374,,1
+剧情简介,8748,PROBE: When to Die,Cosine,3,19932,Nobel,Drama,0.07840840518474579,,1
+剧情简介,8748,PROBE: When to Die,Cosine,4,1151,Menabur Angin Menuai Badai,Drama,0.07542340457439423,,1
+剧情简介,8748,PROBE: When to Die,Cosine,5,5230,"Hissein Habré, A Chadian Tragedy",Documentary,0.07354070991277695,,1
+剧情简介,8748,PROBE: When to Die,Cosine,6,5690,Blood Massacre,Horror | Crime,0.07348518073558807,,1
+剧情简介,8748,PROBE: When to Die,Cosine,7,10949,Void,Action | Thriller | Science Fiction,0.07022710889577866,,1
+剧情简介,8748,PROBE: When to Die,Cosine,8,8995,The Unborn,Horror,0.06734258681535721,,1
+剧情简介,8748,PROBE: When to Die,Cosine,9,463,Anywhere But Home,Mystery,0.0667189359664917,,1
+剧情简介,8748,PROBE: When to Die,Cosine,10,6999,Atmaca Ali,Adventure | Crime,0.06647205352783203,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,1,6999,Atmaca Ali,Adventure | Crime,0.057692307978868484,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,2,463,Anywhere But Home,Mystery,0.054347824305295944,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,3,19932,Nobel,Drama,0.05128205195069313,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,4,1187,Kaleidoscope,Drama | Fantasy | Romance,0.05000000074505806,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,5,18609,From Winter to Winter,Drama,0.04938271641731262,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,6,14845,Ghost Ship,Documentary,0.04938271641731262,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,7,3790,Counteract,Thriller,0.0476190485060215,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,8,18370,The Night Shift,Comedy,0.0470588244497776,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,9,16556,The Jewel of the Nile,Romance | Action | Comedy | Adventure,0.04597701132297516,,1
+剧情简介,8748,PROBE: When to Die,Jaccard,10,8492,Oma's Quilt,Animation,0.04545454680919647,,1
+剧情简介,8748,PROBE: When to Die,Dice,1,6999,Atmaca Ali,Adventure | Crime,0.1090909093618393,,1
+剧情简介,8748,PROBE: When to Die,Dice,2,463,Anywhere But Home,Mystery,0.10309278219938278,,1
+剧情简介,8748,PROBE: When to Die,Dice,3,19932,Nobel,Drama,0.09756097197532654,,1
+剧情简介,8748,PROBE: When to Die,Dice,4,1187,Kaleidoscope,Drama | Fantasy | Romance,0.095238097012043,,1
+剧情简介,8748,PROBE: When to Die,Dice,5,18609,From Winter to Winter,Drama,0.0941176488995552,,1
+剧情简介,8748,PROBE: When to Die,Dice,6,14845,Ghost Ship,Documentary,0.0941176488995552,,1
+剧情简介,8748,PROBE: When to Die,Dice,7,3790,Counteract,Thriller,0.09090909361839294,,1
+剧情简介,8748,PROBE: When to Die,Dice,8,18370,The Night Shift,Comedy,0.08988764137029648,,1
+剧情简介,8748,PROBE: When to Die,Dice,9,16556,The Jewel of the Nile,Romance | Action | Comedy | Adventure,0.08791209012269974,,1
+剧情简介,8748,PROBE: When to Die,Dice,10,8492,Oma's Quilt,Animation,0.08695652335882187,,1
+剧情简介,8748,PROBE: When to Die,Euclidean,1,5481,Only Two Can Play,Comedy,0.4270718991756439,1.3415260314941406,1
+剧情简介,8748,PROBE: When to Die,Euclidean,2,4,Egypt's Lost Cities,History | Documentary,0.4246942400932312,1.3546351194381714,1
+剧情简介,8748,PROBE: When to Die,Euclidean,3,19932,Nobel,Drama,0.4241531789302826,1.3576388359069824,1
+剧情简介,8748,PROBE: When to Die,Euclidean,4,1151,Menabur Angin Menuai Badai,Drama,0.423758327960968,1.3598357439041138,1
+剧情简介,8748,PROBE: When to Die,Euclidean,5,5230,"Hissein Habré, A Chadian Tragedy",Documentary,0.42350998520851135,1.3612195253372192,1
+剧情简介,8748,PROBE: When to Die,Euclidean,6,5690,Blood Massacre,Horror | Crime,0.4235026240348816,1.3612602949142456,1
+剧情简介,8748,PROBE: When to Die,Euclidean,7,10949,Void,Action | Thriller | Science Fiction,0.4230741560459137,1.3636516332626343,1
+剧情简介,8748,PROBE: When to Die,Euclidean,8,8995,The Unborn,Horror,0.42269620299339294,1.3657653331756592,1
+剧情简介,8748,PROBE: When to Die,Euclidean,9,463,Anywhere But Home,Mystery,0.4226146340370178,1.3662217855453491,1
+剧情简介,8748,PROBE: When to Die,Euclidean,10,6999,Atmaca Ali,Adventure | Crime,0.42258235812187195,1.366402506828308,1
+剧情简介,8748,PROBE: When to Die,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.1087858446104768,8.192372441291809,1
+剧情简介,8748,PROBE: When to Die,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.09854307550946707,9.147846460342407,1
+剧情简介,8748,PROBE: When to Die,Manhattan,3,2710,Florjan junak učenjak,Animation,0.09501065100027253,9.52513575553894,1
+剧情简介,8748,PROBE: When to Die,Manhattan,4,11416,How to Vanish Completely,Drama,0.09066318026364875,10.029835894703865,1
+剧情简介,8748,PROBE: When to Die,Manhattan,5,9240,Gupt Gyaan,Romance | Comedy | Drama,0.08957699805497028,10.163580179214478,1
+剧情简介,8748,PROBE: When to Die,Manhattan,6,5918,Magic,Music | Fantasy,0.08919589406924813,10.211278393864632,1
+剧情简介,8748,PROBE: When to Die,Manhattan,7,1567,An Eye for Annai,Animation,0.08915935475838471,10.215873003005981,1
+剧情简介,8748,PROBE: When to Die,Manhattan,8,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.08900811990617179,10.234930038452148,1
+剧情简介,8748,PROBE: When to Die,Manhattan,9,3916,El juego de la venganza,Thriller | Drama | Mystery,0.08869206157430405,10.2749662399292,1
+剧情简介,8748,PROBE: When to Die,Manhattan,10,2815,The Flight from the Netherlands to the Indies,Documentary,0.08853435870952098,10.295049905776978,1
+剧情简介,14115,Future Future,Cosine,1,19837,Small Town Killers,Drama | Comedy | Crime,0.10979373753070831,,1
+剧情简介,14115,Future Future,Cosine,2,19338,Visão 2013 para Roberto Piva,Documentary,0.09407797455787659,,1
+剧情简介,14115,Future Future,Cosine,3,18830,Life Lasts Two Days,Comedy,0.09248264878988266,,1
+剧情简介,14115,Future Future,Cosine,4,4048,Melting Fire Iceman,Drama,0.09148435294628143,,1
+剧情简介,14115,Future Future,Cosine,5,4124,Detective Conan OVA 11: A Secret Order from London,Animation | Mystery,0.08990701287984848,,1
+剧情简介,14115,Future Future,Cosine,6,2068,Óculos para ver Pensamentos,Music | Documentary,0.08127674460411072,,1
+剧情简介,14115,Future Future,Cosine,7,4356,Dismissed,Mystery | Drama,0.07262245565652847,,1
+剧情简介,14115,Future Future,Cosine,8,7719,Kamen Rider Zero-One,Drama,0.0716526061296463,,1
+剧情简介,14115,Future Future,Cosine,9,14132,Versus,Comedy,0.07159005105495453,,1
+剧情简介,14115,Future Future,Cosine,10,15478,DEFCON-4,Science Fiction | Action | Thriller,0.07026732712984085,,1
+剧情简介,14115,Future Future,Jaccard,1,13096,Between Fire and Water,Documentary,0.06521739065647125,,1
+剧情简介,14115,Future Future,Jaccard,2,11206,Grecia,Comedy | Drama,0.0625,,1
+剧情简介,14115,Future Future,Jaccard,3,19740,Crashing the Movies,Comedy,0.06122449040412903,,1
+剧情简介,14115,Future Future,Jaccard,4,1978,Crush Proof,Drama,0.06122449040412903,,1
+剧情简介,14115,Future Future,Jaccard,5,3096,Rotting in the Sun,Thriller | Comedy | Mystery,0.05999999865889549,,1
+剧情简介,14115,Future Future,Jaccard,6,9611,Los náufragos,Drama,0.05970149114727974,,1
+剧情简介,14115,Future Future,Jaccard,7,10176,Final Stop,Thriller | Horror,0.05882352963089943,,1
+剧情简介,14115,Future Future,Jaccard,8,16973,Pro Golfer Oribe Kinjiro,Comedy,0.05882352963089943,,1
+剧情简介,14115,Future Future,Jaccard,9,15202,Relentless Memory,Documentary,0.0555555559694767,,1
+剧情简介,14115,Future Future,Jaccard,10,2639,Cholera,Drama,0.054054055362939835,,1
+剧情简介,14115,Future Future,Dice,1,13096,Between Fire and Water,Documentary,0.12244898080825806,,1
+剧情简介,14115,Future Future,Dice,2,11206,Grecia,Comedy | Drama,0.11764705926179886,,1
+剧情简介,14115,Future Future,Dice,3,19740,Crashing the Movies,Comedy,0.11538461595773697,,1
+剧情简介,14115,Future Future,Dice,4,1978,Crush Proof,Drama,0.11538461595773697,,1
+剧情简介,14115,Future Future,Dice,5,3096,Rotting in the Sun,Thriller | Comedy | Mystery,0.11320754885673523,,1
+剧情简介,14115,Future Future,Dice,6,9611,Los náufragos,Drama,0.11267605423927307,,1
+剧情简介,14115,Future Future,Dice,7,10176,Final Stop,Thriller | Horror,0.1111111119389534,,1
+剧情简介,14115,Future Future,Dice,8,16973,Pro Golfer Oribe Kinjiro,Comedy,0.1111111119389534,,1
+剧情简介,14115,Future Future,Dice,9,15202,Relentless Memory,Documentary,0.10526315867900848,,1
+剧情简介,14115,Future Future,Dice,10,2639,Cholera,Drama,0.10256410390138626,,1
+剧情简介,14115,Future Future,Euclidean,1,19837,Small Town Killers,Drama | Comedy | Crime,0.4283900856971741,1.3343210220336914,1
+剧情简介,14115,Future Future,Euclidean,2,19338,Visão 2013 para Roberto Piva,Documentary,0.42624881863594055,1.3460476398468018,1
+剧情简介,14115,Future Future,Euclidean,3,18830,Life Lasts Two Days,Comedy,0.4260336756706238,1.3472322225570679,1
+剧情简介,14115,Future Future,Euclidean,4,4048,Melting Fire Iceman,Drama,0.42589929699897766,1.3479729890823364,1
+剧情简介,14115,Future Future,Euclidean,5,4124,Detective Conan OVA 11: A Secret Order from London,Animation | Mystery,0.4256872236728668,1.3491426706314087,1
+剧情简介,14115,Future Future,Euclidean,6,2068,Óculos para ver Pensamentos,Music | Documentary,0.4245339035987854,1.3555244207382202,1
+剧情简介,14115,Future Future,Euclidean,7,4356,Dismissed,Mystery | Drama,0.4233890473842621,1.361893892288208,1
+剧情简介,14115,Future Future,Euclidean,8,7719,Kamen Rider Zero-One,Drama,0.423261433839798,1.3626059293746948,1
+剧情简介,14115,Future Future,Euclidean,9,14132,Versus,Comedy,0.42325320839881897,1.3626518249511719,1
+剧情简介,14115,Future Future,Euclidean,10,15478,DEFCON-4,Science Fiction | Action | Thriller,0.4230794608592987,1.3636221885681152,1
+剧情简介,14115,Future Future,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.1432811257691472,5.979286313056946,1
+剧情简介,14115,Future Future,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.12602775107819683,6.934760332107544,1
+剧情简介,14115,Future Future,Manhattan,3,2710,Florjan junak učenjak,Animation,0.12030727014852281,7.312049627304077,1
+剧情简介,14115,Future Future,Manhattan,4,2639,Cholera,Drama,0.11261443078832589,7.879856631159782,1
+剧情简介,14115,Future Future,Manhattan,5,7993,Ein neuer Apparat zur Verhütung von Kinobränden,Documentary,0.11248541151316307,7.890041708946228,1
+剧情简介,14115,Future Future,Manhattan,6,9240,Gupt Gyaan,Romance | Comedy | Drama,0.11172567618103181,7.950494050979614,1
+剧情简介,14115,Future Future,Manhattan,7,11416,How to Vanish Completely,Drama,0.11161111905720188,7.959680795669556,1
+剧情简介,14115,Future Future,Manhattan,8,8547,Afonso Padilha: Gerações,Comedy,0.11110820969163833,8.00023502111435,1
+剧情简介,14115,Future Future,Manhattan,9,1567,An Eye for Annai,Animation,0.11107671590031097,8.002786874771118,1
+剧情简介,14115,Future Future,Manhattan,10,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.1108420861579632,8.021843910217285,1
+剧情简介,1940,The Seven Tapes,Cosine,1,10734,Pioneers of MMA: Kazushi Sakuraba,Documentary,0.10637104511260986,,1
+剧情简介,1940,The Seven Tapes,Cosine,2,12341,The Land Speaks Arabic,Documentary,0.10592687129974365,,1
+剧情简介,1940,The Seven Tapes,Cosine,3,7265,City of Dreams,Documentary,0.09959155321121216,,1
+剧情简介,1940,The Seven Tapes,Cosine,4,17220,Jaws @ 50: The Definitive Inside Story,Documentary,0.09847687184810638,,1
+剧情简介,1940,The Seven Tapes,Cosine,5,16558,A. M. Klein: The Poet as Landscape,Documentary,0.09331250935792923,,1
+剧情简介,1940,The Seven Tapes,Cosine,6,11758,Corydoras,Documentary,0.09225133806467056,,1
+剧情简介,1940,The Seven Tapes,Cosine,7,4739,Being Elmo: A Puppeteer's Journey,Documentary,0.08784438669681549,,1
+剧情简介,1940,The Seven Tapes,Cosine,8,15399,Back Up!,Thriller | TV Movie,0.08371839672327042,,1
+剧情简介,1940,The Seven Tapes,Cosine,9,7704,Here's to the Absent Ladies!,Documentary,0.08297835290431976,,1
+剧情简介,1940,The Seven Tapes,Cosine,10,96,Coronation Girls,Documentary,0.07834256440401077,,1
+剧情简介,1940,The Seven Tapes,Jaccard,1,19103,Yellow Cat in Memory Lane,Documentary,0.0810810774564743,,1
+剧情简介,1940,The Seven Tapes,Jaccard,2,17220,Jaws @ 50: The Definitive Inside Story,Documentary,0.07999999821186066,,1
+剧情简介,1940,The Seven Tapes,Jaccard,3,7265,City of Dreams,Documentary,0.0762711837887764,,1
+剧情简介,1940,The Seven Tapes,Jaccard,4,4739,Being Elmo: A Puppeteer's Journey,Documentary,0.07619047909975052,,1
+剧情简介,1940,The Seven Tapes,Jaccard,5,3167,Hilda Humana Hilst,Documentary,0.07216494530439377,,1
+剧情简介,1940,The Seven Tapes,Jaccard,6,12341,The Land Speaks Arabic,Documentary,0.06896551698446274,,1
+剧情简介,1940,The Seven Tapes,Jaccard,7,16558,A. M. Klein: The Poet as Landscape,Documentary,0.0625,,1
+剧情简介,1940,The Seven Tapes,Jaccard,8,10734,Pioneers of MMA: Kazushi Sakuraba,Documentary,0.0625,,1
+剧情简介,1940,The Seven Tapes,Jaccard,9,13879,Stingl - Little Big Okima,Documentary,0.06185567006468773,,1
+剧情简介,1940,The Seven Tapes,Jaccard,10,12411,Buried at Sea,Documentary,0.061403509229421616,,1
+剧情简介,1940,The Seven Tapes,Dice,1,19103,Yellow Cat in Memory Lane,Documentary,0.15000000596046448,,1
+剧情简介,1940,The Seven Tapes,Dice,2,17220,Jaws @ 50: The Definitive Inside Story,Documentary,0.14814814925193787,,1
+剧情简介,1940,The Seven Tapes,Dice,3,7265,City of Dreams,Documentary,0.14173229038715363,,1
+剧情简介,1940,The Seven Tapes,Dice,4,4739,Being Elmo: A Puppeteer's Journey,Documentary,0.14159291982650757,,1
+剧情简介,1940,The Seven Tapes,Dice,5,3167,Hilda Humana Hilst,Documentary,0.13461539149284363,,1
+剧情简介,1940,The Seven Tapes,Dice,6,12341,The Land Speaks Arabic,Documentary,0.12903225421905518,,1
+剧情简介,1940,The Seven Tapes,Dice,7,16558,A. M. Klein: The Poet as Landscape,Documentary,0.11764705926179886,,1
+剧情简介,1940,The Seven Tapes,Dice,8,10734,Pioneers of MMA: Kazushi Sakuraba,Documentary,0.11764705926179886,,1
+剧情简介,1940,The Seven Tapes,Dice,9,13879,Stingl - Little Big Okima,Documentary,0.11650485545396805,,1
+剧情简介,1940,The Seven Tapes,Dice,10,12411,Buried at Sea,Documentary,0.11570248007774353,,1
+剧情简介,1940,The Seven Tapes,Euclidean,1,10734,Pioneers of MMA: Kazushi Sakuraba,Documentary,0.4279203414916992,1.3368836641311646,1
+剧情简介,1940,The Seven Tapes,Euclidean,2,12341,The Land Speaks Arabic,Documentary,0.42785948514938354,1.3372159004211426,1
+剧情简介,1940,The Seven Tapes,Euclidean,3,7265,City of Dreams,Documentary,0.42699548602104187,1.3419451713562012,1
+剧情简介,1940,The Seven Tapes,Euclidean,4,17220,Jaws @ 50: The Definitive Inside Story,Documentary,0.42684412002563477,1.342775583267212,1
+剧情简介,1940,The Seven Tapes,Euclidean,5,16558,A. M. Klein: The Poet as Landscape,Documentary,0.4261455237865448,1.3466161489486694,1
+剧情简介,1940,The Seven Tapes,Euclidean,6,11758,Corydoras,Documentary,0.42600250244140625,1.347403883934021,1
+剧情简介,1940,The Seven Tapes,Euclidean,7,4739,Being Elmo: A Puppeteer's Journey,Documentary,0.4254104793071747,1.3506706953048706,1
+剧情简介,1940,The Seven Tapes,Euclidean,8,15399,Back Up!,Thriller | TV Movie,0.4248589873313904,1.3537219762802124,1
+剧情简介,1940,The Seven Tapes,Euclidean,9,7704,Here's to the Absent Ladies!,Documentary,0.4247603714466095,1.3542685508728027,1
+剧情简介,1940,The Seven Tapes,Euclidean,10,96,Coronation Girls,Documentary,0.4241444170475006,1.3576873540878296,1
+剧情简介,1940,The Seven Tapes,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.10302723235620413,8.70617163181305,1
+剧情简介,1940,The Seven Tapes,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.09379415080438308,9.661645650863647,1
+剧情简介,1940,The Seven Tapes,Manhattan,3,2710,Florjan junak učenjak,Animation,0.09058844941892716,10.03893494606018,1
+剧情简介,1940,The Seven Tapes,Manhattan,4,19103,Yellow Cat in Memory Lane,Documentary,0.08581015459817741,10.653632424771786,1
+剧情简介,1940,The Seven Tapes,Manhattan,5,9240,Gupt Gyaan,Romance | Comedy | Drama,0.08563565234436946,10.677379369735718,1
+剧情简介,1940,The Seven Tapes,Manhattan,6,11416,How to Vanish Completely,Drama,0.08556833463386823,10.68656611442566,1
+剧情简介,1940,The Seven Tapes,Manhattan,7,1567,An Eye for Annai,Animation,0.08525387440510311,10.729672193527222,1
+剧情简介,1940,The Seven Tapes,Manhattan,8,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.08511558829136286,10.748729228973389,1
+剧情简介,1940,The Seven Tapes,Manhattan,9,3916,El juego de la venganza,Thriller | Drama | Mystery,0.08482652453300962,10.78876543045044,1
+剧情简介,1940,The Seven Tapes,Manhattan,10,9276,The Russian Soldier,TV Movie | Drama,0.08482581832190765,10.788863576948643,1
+剧情简介,3950,Olio for Jasper,Cosine,1,15047,You Must Be This Tall: The Story of Rocky Point Park,Documentary,0.19347107410430908,,1
+剧情简介,3950,Olio for Jasper,Cosine,2,14225,Sukeban Deka the Movie 2: Counter-Attack of the Kazama Sisters,Thriller | Action | Crime,0.1830269694328308,,1
+剧情简介,3950,Olio for Jasper,Cosine,3,10844,The Legend of the Scarecrow,Animation | Horror,0.14390656352043152,,1
+剧情简介,3950,Olio for Jasper,Cosine,4,9546,Half,Romance | Drama,0.09986674785614014,,1
+剧情简介,3950,Olio for Jasper,Cosine,5,4914,Broken Memories,Drama,0.09119671583175659,,1
+剧情简介,3950,Olio for Jasper,Cosine,6,4983,Ambassadors of the Sky,Documentary,0.07172340154647827,,1
+剧情简介,3950,Olio for Jasper,Cosine,7,19354,Ang. Lone,Drama,0.0711761862039566,,1
+剧情简介,3950,Olio for Jasper,Cosine,8,6395,"The Land of Oz, a Sequel to the 'Wizard of Oz’",Fantasy,0.06803514063358307,,1
+剧情简介,3950,Olio for Jasper,Cosine,9,11075,Election Day,Comedy,0.06431609392166138,,1
+剧情简介,3950,Olio for Jasper,Cosine,10,289,Place of Solace,Documentary,0.0638229250907898,,1
+剧情简介,3950,Olio for Jasper,Jaccard,1,18330,Too Many Kisses,Adventure | Drama | Comedy,0.08196721225976944,,1
+剧情简介,3950,Olio for Jasper,Jaccard,2,3409,Companion,Romance | Drama | Comedy,0.07017543911933899,,1
+剧情简介,3950,Olio for Jasper,Jaccard,3,9546,Half,Romance | Drama,0.06976744532585144,,1
+剧情简介,3950,Olio for Jasper,Jaccard,4,5905,Pulanaivu,Thriller | Crime | Romance,0.06666667014360428,,1
+剧情简介,3950,Olio for Jasper,Jaccard,5,10844,The Legend of the Scarecrow,Animation | Horror,0.06329113990068436,,1
+剧情简介,3950,Olio for Jasper,Jaccard,6,4027,Ana y Manuel,Romance | Drama,0.06315789371728897,,1
+剧情简介,3950,Olio for Jasper,Jaccard,7,8038,Easy Living,Comedy | Romance,0.0625,,1
+剧情简介,3950,Olio for Jasper,Jaccard,8,12880,The Boy with Two Shadows,Animation | Science Fiction | Fantasy | Family,0.0625,,1
+剧情简介,3950,Olio for Jasper,Jaccard,9,11116,Urban Relics,Crime | Comedy,0.06122449040412903,,1
+剧情简介,3950,Olio for Jasper,Jaccard,10,17504,Dance It Out,Drama,0.06060606241226196,,1
+剧情简介,3950,Olio for Jasper,Dice,1,18330,Too Many Kisses,Adventure | Drama | Comedy,0.1515151560306549,,1
+剧情简介,3950,Olio for Jasper,Dice,2,3409,Companion,Romance | Drama | Comedy,0.13114753365516663,,1
+剧情简介,3950,Olio for Jasper,Dice,3,9546,Half,Romance | Drama,0.1304347813129425,,1
+剧情简介,3950,Olio for Jasper,Dice,4,5905,Pulanaivu,Thriller | Crime | Romance,0.125,,1
+剧情简介,3950,Olio for Jasper,Dice,5,10844,The Legend of the Scarecrow,Animation | Horror,0.1190476194024086,,1
+剧情简介,3950,Olio for Jasper,Dice,6,4027,Ana y Manuel,Romance | Drama,0.11881188303232193,,1
+剧情简介,3950,Olio for Jasper,Dice,7,8038,Easy Living,Comedy | Romance,0.11764705926179886,,1
+剧情简介,3950,Olio for Jasper,Dice,8,12880,The Boy with Two Shadows,Animation | Science Fiction | Fantasy | Family,0.11764705926179886,,1
+剧情简介,3950,Olio for Jasper,Dice,9,11116,Urban Relics,Crime | Comedy,0.11538461595773697,,1
+剧情简介,3950,Olio for Jasper,Dice,10,17504,Dance It Out,Drama,0.11428571492433548,,1
+剧情简介,3950,Olio for Jasper,Euclidean,1,15047,You Must Be This Tall: The Story of Rocky Point Park,Documentary,0.4405166208744049,1.2700620889663696,1
+剧情简介,3950,Olio for Jasper,Euclidean,2,14225,Sukeban Deka the Movie 2: Counter-Attack of the Kazama Sisters,Thriller | Action | Crime,0.4389316439628601,1.278259038925171,1
+剧情简介,3950,Olio for Jasper,Euclidean,3,10844,The Legend of the Scarecrow,Animation | Horror,0.43318068981170654,1.3085055351257324,1
+剧情简介,3950,Olio for Jasper,Euclidean,4,9546,Half,Romance | Drama,0.42703285813331604,1.3417401313781738,1
+剧情简介,3950,Olio for Jasper,Euclidean,5,4914,Broken Memories,Drama,0.42586055397987366,1.3481863737106323,1
+剧情简介,3950,Olio for Jasper,Euclidean,6,4983,Ambassadors of the Sky,Documentary,0.42327073216438293,1.3625539541244507,1
+剧情简介,3950,Olio for Jasper,Euclidean,7,19354,Ang. Lone,Drama,0.4231988191604614,1.3629554510116577,1
+剧情简介,3950,Olio for Jasper,Euclidean,8,6395,"The Land of Oz, a Sequel to the 'Wizard of Oz’",Fantasy,0.4227868318557739,1.3652580976486206,1
+剧情简介,3950,Olio for Jasper,Euclidean,9,11075,Election Day,Comedy,0.42230093479156494,1.3679794073104858,1
+剧情简介,3950,Olio for Jasper,Euclidean,10,289,Place of Solace,Documentary,0.42223668098449707,1.3683398962020874,1
+剧情简介,3950,Olio for Jasper,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.14560800884596536,5.867754101753235,1
+剧情简介,3950,Olio for Jasper,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.1278244715043859,6.823228120803833,1
+剧情简介,3950,Olio for Jasper,Manhattan,3,2710,Florjan junak učenjak,Animation,0.1219435249352509,7.200517416000366,1
+剧情简介,3950,Olio for Jasper,Manhattan,4,9546,Half,Romance | Drama,0.11577784263969379,7.63723124563694,1
+剧情简介,3950,Olio for Jasper,Manhattan,5,9240,Gupt Gyaan,Romance | Comedy | Drama,0.11313545845522813,7.838961839675903,1
+剧情简介,3950,Olio for Jasper,Manhattan,6,11416,How to Vanish Completely,Drama,0.11301799359099154,7.848148584365845,1
+剧情简介,3950,Olio for Jasper,Manhattan,7,1567,An Eye for Annai,Animation,0.11247006613237873,7.891254663467407,1
+剧情简介,3950,Olio for Jasper,Manhattan,8,5637,Ernst van der Pasch - Scherp Blijven,Comedy,0.11222951943666898,7.910311698913574,1
+剧情简介,3950,Olio for Jasper,Manhattan,9,3916,El juego de la venganza,Thriller | Drama | Mystery,0.11172750055406856,7.950347900390625,1
+剧情简介,3950,Olio for Jasper,Manhattan,10,2815,The Flight from the Netherlands to the Indies,Documentary,0.11147735675991928,7.970431566238403,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,1,4752,Barney: A Game For Everyone!,Family,0.2057240605354309,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,2,10783,Sing & Dance With Barney,Family | Music,0.14118336141109467,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,3,16197,For We Are Many,Horror,0.10347346216440201,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,4,13970,The Barber of Seville,Animation | Comedy,0.10270309448242188,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,5,2639,Cholera,Drama,0.08779369294643402,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,6,11651,Pinkfong 50 Best Hits: Baby Shark and More,Music,0.08760292828083038,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,7,12999,The Case of the Howling Dog,Mystery | Crime,0.08604313433170319,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,8,15794,Pact of Vengeance,Action | Thriller | Drama | Mystery,0.07849110662937164,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,9,13565,Baby Ballet,Family,0.07565963268280029,,1
+剧情简介,17131,Walk Around the Block with Barney,Cosine,10,4254,Some: An Erotic Tale,Comedy | Drama,0.07435085624456406,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,1,4752,Barney: A Game For Everyone!,Family,0.07594936341047287,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,2,11651,Pinkfong 50 Best Hits: Baby Shark and More,Music,0.06849315017461777,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,3,4254,Some: An Erotic Tale,Comedy | Drama,0.06521739065647125,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,4,12999,The Case of the Howling Dog,Mystery | Crime,0.06410256773233414,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,5,9126,Tales of Luanda: Hope the Pitanga Cherries Grow,Documentary,0.060975611209869385,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,6,16197,For We Are Many,Horror,0.05714285746216774,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,7,6403,Ederlezi: Spring Comes to the Neighborhood,Documentary,0.0555555559694767,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,8,17903,Alien,Drama,0.054347824305295944,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,9,8846,Tran·si·tions,Drama,0.05376344174146652,,1
+剧情简介,17131,Walk Around the Block with Barney,Jaccard,10,17045,"Adeus, Querido Mandí",Drama | Animation,0.0533333346247673,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,1,4752,Barney: A Game For Everyone!,Family,0.1411764770746231,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,2,11651,Pinkfong 50 Best Hits: Baby Shark and More,Music,0.12820513546466827,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,3,4254,Some: An Erotic Tale,Comedy | Drama,0.12244898080825806,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,4,12999,The Case of the Howling Dog,Mystery | Crime,0.1204819306731224,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,5,9126,Tales of Luanda: Hope the Pitanga Cherries Grow,Documentary,0.1149425283074379,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,6,16197,For We Are Many,Horror,0.10810811072587967,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,7,6403,Ederlezi: Spring Comes to the Neighborhood,Documentary,0.10526315867900848,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,8,17903,Alien,Drama,0.10309278219938278,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,9,8846,Tran·si·tions,Drama,0.10204081982374191,,1
+剧情简介,17131,Walk Around the Block with Barney,Dice,10,17045,"Adeus, Querido Mandí",Drama | Animation,0.10126582533121109,,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,1,4752,Barney: A Game For Everyone!,Family,0.4424039423465729,1.2603776454925537,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,2,10783,Sing & Dance With Barney,Family | Music,0.4327908158302307,1.3105850219726562,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,3,16197,For We Are Many,Horror,0.4275241196155548,1.3390493392944336,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,4,13970,The Barber of Seville,Animation | Comedy,0.4274190366268158,1.3396245241165161,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,5,2639,Cholera,Drama,0.42540374398231506,1.3507081270217896,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,6,11651,Pinkfong 50 Best Hits: Baby Shark and More,Music,0.4253781735897064,1.3508493900299072,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,7,12999,The Case of the Howling Dog,Mystery | Crime,0.4251694083213806,1.352003574371338,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,8,15794,Pact of Vengeance,Action | Thriller | Drama | Mystery,0.42416414618492126,1.357577919960022,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,9,13565,Baby Ballet,Family,0.42378950119018555,1.3596619367599487,1
+剧情简介,17131,Walk Around the Block with Barney,Euclidean,10,4254,Some: An Erotic Tale,Comedy | Drama,0.4236167371273041,1.3606241941452026,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,1,7990,Добрая подружка для всех,Comedy | Romance,0.11085897705170088,8.020469307899475,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,2,9841,Pósturinn Páll 1,Animation | Family,0.10024114684959103,8.975943326950073,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,3,2710,Florjan junak učenjak,Animation,0.0965881900365012,9.353232622146606,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,4,2639,Cholera,Drama,0.09261390309057177,9.797514915466309,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,5,11416,How to Vanish Completely,Drama,0.09217541431833198,9.848879903554916,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,6,1527,Silent Cradle,Mystery | Drama | Crime,0.09164678684565652,9.911457285284996,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,7,68,Kim Heesun,Drama,0.0910156112209368,9.987126126885414,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,8,9240,Gupt Gyaan,Romance | Comedy | Drama,0.090977927738524,9.991677045822144,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,9,10108,Love Prem Reloaded,Romance,0.09063815263941,10.032881528139114,1
+剧情简介,17131,Walk Around the Block with Barney,Manhattan,10,1567,An Eye for Annai,Animation,0.09054715032783615,10.043969869613647,1

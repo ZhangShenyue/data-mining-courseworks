@@ -1,0 +1,15 @@
+﻿关联规则,0.003,0.005,0.008,0.01,0.015
+Adventure → Action,1,1,1,1,0
+Mystery → Thriller,1,1,1,1,0
+Romance → Drama,1,1,1,1,1
+Romance → Comedy,1,1,1,1,1
+War → Drama,1,1,1,0,0
+Crime → Drama,1,1,1,1,1
+History → Documentary,1,1,1,0,0
+1930s → Comedy,1,1,1,0,0
+1920s → Drama,1,1,0,0,0
+Mystery → 2020s,1,1,1,1,0
+Horror → 2020s,1,1,1,1,1
+Documentary → 2010s,1,1,1,1,1
+Horror + Thriller → 2020s,1,1,0,0,0
+Drama + Mystery → 2020s,1,1,0,0,0

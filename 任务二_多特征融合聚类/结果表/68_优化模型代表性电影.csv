@@ -1,0 +1,73 @@
+﻿簇编号,代表性排名,movie_id,电影名称,上映年份,电影类型,评分,影评数量,总点赞,中心距离
+0,1,11948,60 Seconds to Die 3,2021.0,Horror,,3,7,0.22795285
+0,2,6548,Mære,2019.0,Horror,,4,7,0.22795285
+0,3,14969,Orpheus,2022.0,Horror,,7,7,0.22795285
+0,4,2086,Curse of the Apocalypse: Chapter 1,2020.0,Horror,,3,7,0.22795285
+0,5,257,Cin Kuyusu,2015.0,Horror,,5,7,0.22795285
+0,6,139,Monastery,2021.0,Horror,,7,7,0.22795285
+0,7,7854,Desperate Souls,2005.0,Horror,,2,6,0.22812891
+0,8,12224,Vampire Club 3D,2013.0,Horror,,3,6,0.22812891
+1,1,14227,HD21 The Worlds of Gerry Anderson in High Definition,2016.0,Crime | Family | Fantasy | Adventure | Action | Science Fiction,,1,4,0.8439903
+1,2,4774,Yellow Cargo,1936.0,Action | Drama | Crime,,4,5,0.84657115
+1,3,4896,Zila Ghaziabad,2013.0,Action | Crime | Drama,2.77,3,4,0.8470823
+1,4,669,I Am a Father,2011.0,Action | Drama | Crime,,1,4,0.8470823
+1,5,7162,The Huntress,2000.0,Drama | Crime | TV Movie | Action,,1,2,0.84833676
+1,6,4203,Emergency Squad,1940.0,Crime | Drama | Action,,3,3,0.8484572
+1,7,8702,Karam,2005.0,Drama | Crime | Action,,6,10,0.8488352
+1,8,9013,Spectre: Genesis,2023.0,Drama | Crime | Action,,4,17,0.855128
+2,1,4563,Thotti Gang,2002.0,Comedy,3.32,3,4,0.23809125
+2,2,8775,Ci vuole un gran fisico,2013.0,Comedy,,3,4,0.23809125
+2,3,8316,Eine Klasse für sich,2019.0,Comedy,,1,4,0.23809125
+2,4,9550,What Price Goofy?,1925.0,Comedy,,4,4,0.23809125
+2,5,17914,Muppet Side Splitter,1981.0,Comedy,,2,4,0.23809125
+2,6,845,Peed Into the Wind,1972.0,Comedy,,2,4,0.23809125
+2,7,2567,Colonel Kwiatkowski,1996.0,Comedy,3.39,3,4,0.23809125
+2,8,11508,Süpürrr!,2009.0,Comedy,,2,4,0.23809125
+3,1,19070,Les Misérables,1917.0,Drama,,1,3,0.12811229
+3,2,19353,All Remains to People,1963.0,Drama,,2,3,0.12811229
+3,3,5185,Brother Dejan,2015.0,Drama,,2,3,0.12811229
+3,4,18812,Praça Saens Peña,2008.0,Drama,,3,3,0.12811229
+3,5,5094,Naked,2013.0,Drama,,2,3,0.12811229
+3,6,6264,My Sister is a Butterfly,2024.0,Drama,,3,3,0.12811229
+3,7,5752,The Love of the Ferry: New Legend of Liao Zhai,2022.0,Drama,,1,3,0.12811229
+3,8,5747,Love Scene Number,2021.0,Drama,,2,3,0.12811229
+4,1,1,Our Mothers' Land,2020.0,Documentary,,2,2,0.13819368
+4,2,19960,Wild Mane Crop,2017.0,Documentary,,1,2,0.13819368
+4,3,19829,Ruinas tu reino,2016.0,Documentary,,2,2,0.13819368
+4,4,19853,Darlo todo,2023.0,Documentary,,1,2,0.13819368
+4,5,14351,Brevíssima História das Gentes de Santos,1996.0,Documentary,,2,2,0.13819368
+4,6,15047,You Must Be This Tall: The Story of Rocky Point Park,2007.0,Documentary,,2,2,0.13819368
+4,7,3580,När Domus kom till stan,2004.0,Documentary,,2,2,0.13819368
+4,8,4695,Everything Is Under Control,2015.0,Documentary,,2,2,0.13819368
+5,1,14604,Le Grand Cirque,2025.0,Thriller,,4,9,0.43034595
+5,2,14206,Alice Fades Away,2021.0,Thriller,,6,9,0.43034595
+5,3,683,Heavy Metal Horror,2014.0,Thriller,,2,9,0.43034595
+5,4,5320,The Jogger,2013.0,Thriller,,7,9,0.43034595
+5,5,4758,6 Calvary Street,1973.0,Thriller,,3,9,0.43034595
+5,6,2876,Jasmine,2015.0,Thriller,,4,9,0.43034595
+5,7,5869,Don’t Let Me Stay,2023.0,Thriller,,5,11,0.43043163
+5,8,12459,Out of Control,1998.0,Thriller,,5,11,0.43043163
+6,1,10596,Lunar Beast: Save the Celebration,2021.0,Animation,,2,4,0.22802135
+6,2,2546,URDA -ウルダ-,2002.0,Animation,,3,4,0.22802135
+6,3,2150,A Piece of Mine,2024.0,Animation,,4,4,0.22802135
+6,4,12568,Prickles the Cactus,2000.0,Animation,,3,4,0.22802135
+6,5,14269,The Northeast Kingdom,2018.0,Animation,,2,4,0.22802135
+6,6,2223,Galaxy Warring State Chronicle Rai,1994.0,Animation,,3,4,0.22802135
+6,7,6702,Ready,2023.0,Animation,,3,4,0.22802135
+6,8,16985,Case of the Lost Sheep,1935.0,Animation,,2,4,0.22802135
+7,1,1780,Attraction,2024.0,Drama | Romance,,5,10,0.3366621
+7,2,3870,Meeting with Diego,2021.0,Romance | Drama,,5,10,0.3366621
+7,3,11952,Honeymoon,1976.0,Drama | Romance,,4,9,0.33667126
+7,4,15372,Arini (There are Still Trains Passing By),1987.0,Drama | Romance,,7,9,0.33667126
+7,5,11933,Pasiones tormentosas,1946.0,Drama | Romance,,2,9,0.33667126
+7,6,4365,Biko,2022.0,Romance | Drama,,5,9,0.33667126
+7,7,3315,Kadalora Kavithaigal,1986.0,Drama | Romance,,6,9,0.33667126
+7,8,14852,"De noite, na cama",2023.0,Drama | Romance,,6,9,0.33667126
+8,1,13389,Sheryl Crow - Live at the Capitol Theatre,2018.0,Music,,3,3,0.2405896
+8,2,9237,Emmylou Harris: The Beat Club,1977.0,Music,,2,3,0.2405896
+8,3,15980,PAN! Our Music Odyssey,2014.0,Music,,2,3,0.2405896
+8,4,17227,The Who: Live in Hyde Park,2015.0,Music,,2,3,0.2405896
+8,5,11840,Crianças Diante do Trono - Vol. 1,2001.0,Music,,1,3,0.2405896
+8,6,16219,In The Basement,2025.0,Music,,3,3,0.2405896
+8,7,14978,A Walk Worthwhile,2009.0,Music,,3,3,0.2405896
+8,8,2328,Regina Spektor: Live on Soundstage,2017.0,Music,,3,3,0.2405896

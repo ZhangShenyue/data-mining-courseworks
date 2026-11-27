@@ -1,0 +1,401 @@
+﻿特征,输入电影ID,输入电影,算法,排名,推荐电影ID,推荐电影,推荐电影类型,相似度,距离,最高分并列数量
+电影类型,1760,Agony,Cosine,1,9323,100 EUR,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,2,11089,100% Era,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,3,12870,14 d’abril. Macià contra Companys,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,4,19397,1432,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,5,8267,2 Penkuttikal,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,6,14878,22 Bahnen,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,7,118,25° 45′ 32″,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,8,2500,45m²,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,9,658,5 Rounds,Drama,1.0,,1052
+电影类型,1760,Agony,Cosine,10,16826,6 points,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,1,9323,100 EUR,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,2,11089,100% Era,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,3,12870,14 d’abril. Macià contra Companys,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,4,19397,1432,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,5,8267,2 Penkuttikal,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,6,14878,22 Bahnen,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,7,118,25° 45′ 32″,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,8,2500,45m²,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,9,658,5 Rounds,Drama,1.0,,1052
+电影类型,1760,Agony,Jaccard,10,16826,6 points,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,1,9323,100 EUR,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,2,11089,100% Era,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,3,12870,14 d’abril. Macià contra Companys,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,4,19397,1432,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,5,8267,2 Penkuttikal,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,6,14878,22 Bahnen,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,7,118,25° 45′ 32″,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,8,2500,45m²,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,9,658,5 Rounds,Drama,1.0,,1052
+电影类型,1760,Agony,Dice,10,16826,6 points,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,1,9323,100 EUR,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,2,11089,100% Era,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,3,12870,14 d’abril. Macià contra Companys,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,4,19397,1432,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,5,8267,2 Penkuttikal,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,6,14878,22 Bahnen,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,7,118,25° 45′ 32″,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,8,2500,45m²,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,9,658,5 Rounds,Drama,1.0,,1052
+电影类型,1760,Agony,Hamming,10,16826,6 points,Drama,1.0,,1052
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,1,5529,Doctor Who: The Massacre of St Bartholomew's Eve,TV Movie | Drama | Action | History | Science Fiction | Adventure,0.9128708839416504,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,2,11099,Airtight,Drama | Action | Science Fiction | TV Movie,0.8944271802902222,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,3,2428,Godzilla vs. Mechagodzilla II,Adventure | Science Fiction | Drama | Action,0.8944271802902222,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,4,12710,Spaceship to the Unknown,TV Movie | Action | Adventure | Science Fiction,0.8944271802902222,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,5,9492,Diebuster: The Movie,Drama | Science Fiction | Adventure | Animation | Action,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,6,5650,Gunbuster vs Diebuster: Aim for the Top! The GATTAI!! Movie,Animation | Science Fiction | Drama | Action | Adventure,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,7,13094,The Box Boy 2: A Christmas Meltdown,Drama | TV Movie | Adventure | Science Fiction | Comedy,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,8,3961,Adventures of the Queen,Action | TV Movie | Drama,0.774596631526947,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,9,19594,Alien Siege,Science Fiction | Action | Adventure,0.774596631526947,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Cosine,10,11550,BAGz,Adventure | Drama | Action,0.774596631526947,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,1,5529,Doctor Who: The Massacre of St Bartholomew's Eve,TV Movie | Drama | Action | History | Science Fiction | Adventure,0.8333333134651184,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,2,11099,Airtight,Drama | Action | Science Fiction | TV Movie,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,3,2428,Godzilla vs. Mechagodzilla II,Adventure | Science Fiction | Drama | Action,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,4,12710,Spaceship to the Unknown,TV Movie | Action | Adventure | Science Fiction,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,5,9492,Diebuster: The Movie,Drama | Science Fiction | Adventure | Animation | Action,0.6666666865348816,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,6,5650,Gunbuster vs Diebuster: Aim for the Top! The GATTAI!! Movie,Animation | Science Fiction | Drama | Action | Adventure,0.6666666865348816,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,7,13094,The Box Boy 2: A Christmas Meltdown,Drama | TV Movie | Adventure | Science Fiction | Comedy,0.6666666865348816,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,8,3961,Adventures of the Queen,Action | TV Movie | Drama,0.6000000238418579,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,9,19594,Alien Siege,Science Fiction | Action | Adventure,0.6000000238418579,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Jaccard,10,11550,BAGz,Adventure | Drama | Action,0.6000000238418579,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,1,5529,Doctor Who: The Massacre of St Bartholomew's Eve,TV Movie | Drama | Action | History | Science Fiction | Adventure,0.9090909361839294,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,2,11099,Airtight,Drama | Action | Science Fiction | TV Movie,0.8888888955116272,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,3,2428,Godzilla vs. Mechagodzilla II,Adventure | Science Fiction | Drama | Action,0.8888888955116272,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,4,12710,Spaceship to the Unknown,TV Movie | Action | Adventure | Science Fiction,0.8888888955116272,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,5,9492,Diebuster: The Movie,Drama | Science Fiction | Adventure | Animation | Action,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,6,5650,Gunbuster vs Diebuster: Aim for the Top! The GATTAI!! Movie,Animation | Science Fiction | Drama | Action | Adventure,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,7,13094,The Box Boy 2: A Christmas Meltdown,Drama | TV Movie | Adventure | Science Fiction | Comedy,0.800000011920929,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,8,3961,Adventures of the Queen,Action | TV Movie | Drama,0.75,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,9,19594,Alien Siege,Science Fiction | Action | Adventure,0.75,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Dice,10,11550,BAGz,Adventure | Drama | Action,0.75,,1
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,1,11099,Airtight,Drama | Action | Science Fiction | TV Movie,0.9473684430122375,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,2,5529,Doctor Who: The Massacre of St Bartholomew's Eve,TV Movie | Drama | Action | History | Science Fiction | Adventure,0.9473684430122375,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,3,2428,Godzilla vs. Mechagodzilla II,Adventure | Science Fiction | Drama | Action,0.9473684430122375,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,4,12710,Spaceship to the Unknown,TV Movie | Action | Adventure | Science Fiction,0.9473684430122375,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,5,3961,Adventures of the Queen,Action | TV Movie | Drama,0.8947368264198303,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,6,19594,Alien Siege,Science Fiction | Action | Adventure,0.8947368264198303,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,7,11550,BAGz,Adventure | Drama | Action,0.8947368264198303,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,8,15108,Black Adam,Science Fiction | Adventure | Action,0.8947368264198303,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,9,3638,Crush,Adventure | Drama | Action,0.8947368264198303,,4
+电影类型,15516,Doctor Who: Mawdryn Undead,Hamming,10,9492,Diebuster: The Movie,Drama | Science Fiction | Adventure | Animation | Action,0.8947368264198303,,4
+电影类型,1838,The Last Race,Cosine,1,4632,"""Now I Am Yours""",Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,2,13139,#Aftermetoo,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,3,18924,(In)continente,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,4,11562,101 Body Shocks,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,5,14857,13 Times Evil,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,6,8423,1913 Massacre,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,7,4083,1967: When LA Wolves conquered the USA,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,8,13930,1968 The Braibanti Trial,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,9,15432,2 Days: Mikey Garcia,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Cosine,10,9385,306 Hollywood,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,1,4632,"""Now I Am Yours""",Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,2,13139,#Aftermetoo,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,3,18924,(In)continente,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,4,11562,101 Body Shocks,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,5,14857,13 Times Evil,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,6,8423,1913 Massacre,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,7,4083,1967: When LA Wolves conquered the USA,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,8,13930,1968 The Braibanti Trial,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,9,15432,2 Days: Mikey Garcia,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Jaccard,10,9385,306 Hollywood,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,1,4632,"""Now I Am Yours""",Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,2,13139,#Aftermetoo,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,3,18924,(In)continente,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,4,11562,101 Body Shocks,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,5,14857,13 Times Evil,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,6,8423,1913 Massacre,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,7,4083,1967: When LA Wolves conquered the USA,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,8,13930,1968 The Braibanti Trial,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,9,15432,2 Days: Mikey Garcia,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Dice,10,9385,306 Hollywood,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,1,4632,"""Now I Am Yours""",Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,2,13139,#Aftermetoo,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,3,18924,(In)continente,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,4,11562,101 Body Shocks,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,5,14857,13 Times Evil,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,6,8423,1913 Massacre,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,7,4083,1967: When LA Wolves conquered the USA,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,8,13930,1968 The Braibanti Trial,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,9,15432,2 Days: Mikey Garcia,Documentary,1.0,,1413
+电影类型,1838,The Last Race,Hamming,10,9385,306 Hollywood,Documentary,1.0,,1413
+电影类型,13342,Ahmed Notredame,Cosine,1,4028,(R)Evolutie,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,2,19136,14 Kisses,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,3,16020,186 Kilometers,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,4,5535,4 Toes,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,5,5862,4G,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,6,6529,"522. A Cat, a Chinese Guy and My Father",Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,7,6601,6 Stars Family,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,8,15873,60 Going On 12,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,9,15187,A Cheesy Christmas,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Cosine,10,15918,A Commendable yet Terribly Conceived Heist for an Expensive Spoon,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,1,4028,(R)Evolutie,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,2,19136,14 Kisses,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,3,16020,186 Kilometers,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,4,5535,4 Toes,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,5,5862,4G,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,6,6529,"522. A Cat, a Chinese Guy and My Father",Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,7,6601,6 Stars Family,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,8,15873,60 Going On 12,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,9,15187,A Cheesy Christmas,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Jaccard,10,15918,A Commendable yet Terribly Conceived Heist for an Expensive Spoon,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,1,4028,(R)Evolutie,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,2,19136,14 Kisses,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,3,16020,186 Kilometers,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,4,5535,4 Toes,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,5,5862,4G,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,6,6529,"522. A Cat, a Chinese Guy and My Father",Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,7,6601,6 Stars Family,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,8,15873,60 Going On 12,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,9,15187,A Cheesy Christmas,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Dice,10,15918,A Commendable yet Terribly Conceived Heist for an Expensive Spoon,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,1,4028,(R)Evolutie,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,2,19136,14 Kisses,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,3,16020,186 Kilometers,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,4,5535,4 Toes,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,5,5862,4G,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,6,6529,"522. A Cat, a Chinese Guy and My Father",Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,7,6601,6 Stars Family,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,8,15873,60 Going On 12,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,9,15187,A Cheesy Christmas,Comedy,1.0,,459
+电影类型,13342,Ahmed Notredame,Hamming,10,15918,A Commendable yet Terribly Conceived Heist for an Expensive Spoon,Comedy,1.0,,459
+电影类型,8849,The Killing Angels,Cosine,1,9409,18 Shaolin Riders,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,2,1841,Adventure of Shaolin,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,3,2616,After the Condor,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,4,15906,Assassin Swordsman,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,5,6800,B.L.A.C.K,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,6,13396,Because of Oh Yeah,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,7,10768,Bionic Ninja,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,8,9708,Blood Mercury,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,9,16525,Bros. Maxman,Action,1.0,,57
+电影类型,8849,The Killing Angels,Cosine,10,12160,Cannonball Run Europe:  The Great Escape,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,1,9409,18 Shaolin Riders,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,2,1841,Adventure of Shaolin,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,3,2616,After the Condor,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,4,15906,Assassin Swordsman,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,5,6800,B.L.A.C.K,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,6,13396,Because of Oh Yeah,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,7,10768,Bionic Ninja,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,8,9708,Blood Mercury,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,9,16525,Bros. Maxman,Action,1.0,,57
+电影类型,8849,The Killing Angels,Jaccard,10,12160,Cannonball Run Europe:  The Great Escape,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,1,9409,18 Shaolin Riders,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,2,1841,Adventure of Shaolin,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,3,2616,After the Condor,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,4,15906,Assassin Swordsman,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,5,6800,B.L.A.C.K,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,6,13396,Because of Oh Yeah,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,7,10768,Bionic Ninja,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,8,9708,Blood Mercury,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,9,16525,Bros. Maxman,Action,1.0,,57
+电影类型,8849,The Killing Angels,Dice,10,12160,Cannonball Run Europe:  The Great Escape,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,1,9409,18 Shaolin Riders,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,2,1841,Adventure of Shaolin,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,3,2616,After the Condor,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,4,15906,Assassin Swordsman,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,5,6800,B.L.A.C.K,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,6,13396,Because of Oh Yeah,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,7,10768,Bionic Ninja,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,8,9708,Blood Mercury,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,9,16525,Bros. Maxman,Action,1.0,,57
+电影类型,8849,The Killing Angels,Hamming,10,12160,Cannonball Run Europe:  The Great Escape,Action,1.0,,57
+电影类型,8748,PROBE: When to Die,Cosine,1,10141,Actium Maximus,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,2,345,Assassins Revenge,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,3,10843,Cosmic Slop,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,4,2218,Der Milchshorf: La Costra Láctea,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,5,11291,Exit,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,6,3902,Fade,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,7,19024,Galaxy Hunter,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,8,7422,God of Thunder,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,9,7354,Mission from Outer Space 2037,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Cosine,10,10148,Mutant World,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,1,10141,Actium Maximus,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,2,345,Assassins Revenge,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,3,10843,Cosmic Slop,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,4,2218,Der Milchshorf: La Costra Láctea,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,5,11291,Exit,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,6,3902,Fade,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,7,19024,Galaxy Hunter,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,8,7422,God of Thunder,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,9,7354,Mission from Outer Space 2037,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Jaccard,10,10148,Mutant World,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,1,10141,Actium Maximus,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,2,345,Assassins Revenge,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,3,10843,Cosmic Slop,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,4,2218,Der Milchshorf: La Costra Láctea,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,5,11291,Exit,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,6,3902,Fade,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,7,19024,Galaxy Hunter,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,8,7422,God of Thunder,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,9,7354,Mission from Outer Space 2037,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Dice,10,10148,Mutant World,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,1,10141,Actium Maximus,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,2,345,Assassins Revenge,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,3,10843,Cosmic Slop,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,4,2218,Der Milchshorf: La Costra Láctea,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,5,11291,Exit,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,6,3902,Fade,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,7,19024,Galaxy Hunter,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,8,7422,God of Thunder,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,9,7354,Mission from Outer Space 2037,Science Fiction,1.0,,26
+电影类型,8748,PROBE: When to Die,Hamming,10,10148,Mutant World,Science Fiction,1.0,,26
+电影类型,14115,Future Future,Cosine,1,750,A Time in Eternity,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Cosine,2,2448,De mystiske Z-Straaler,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Cosine,3,10040,Divine Love,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Cosine,4,11872,F for Freaks,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Cosine,5,674,FRONTIER,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Cosine,6,14561,Immortal,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Cosine,7,836,Invisible Adversaries,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Cosine,8,11164,LFO,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Cosine,9,10440,Malevil,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Cosine,10,255,Prime Orbit,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Jaccard,1,750,A Time in Eternity,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Jaccard,2,2448,De mystiske Z-Straaler,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Jaccard,3,10040,Divine Love,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Jaccard,4,11872,F for Freaks,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Jaccard,5,674,FRONTIER,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Jaccard,6,14561,Immortal,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Jaccard,7,836,Invisible Adversaries,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Jaccard,8,11164,LFO,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Jaccard,9,10440,Malevil,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Jaccard,10,255,Prime Orbit,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Dice,1,750,A Time in Eternity,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Dice,2,2448,De mystiske Z-Straaler,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Dice,3,10040,Divine Love,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Dice,4,11872,F for Freaks,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Dice,5,674,FRONTIER,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Dice,6,14561,Immortal,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Dice,7,836,Invisible Adversaries,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Dice,8,11164,LFO,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Dice,9,10440,Malevil,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Dice,10,255,Prime Orbit,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Hamming,1,750,A Time in Eternity,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Hamming,2,2448,De mystiske Z-Straaler,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Hamming,3,10040,Divine Love,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Hamming,4,11872,F for Freaks,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Hamming,5,674,FRONTIER,Science Fiction | Drama,1.0,,21
+电影类型,14115,Future Future,Hamming,6,14561,Immortal,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Hamming,7,836,Invisible Adversaries,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Hamming,8,11164,LFO,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Hamming,9,10440,Malevil,Drama | Science Fiction,1.0,,21
+电影类型,14115,Future Future,Hamming,10,255,Prime Orbit,Drama | Science Fiction,1.0,,21
+电影类型,1940,The Seven Tapes,Cosine,1,4632,"""Now I Am Yours""",Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,2,13139,#Aftermetoo,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,3,18924,(In)continente,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,4,11562,101 Body Shocks,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,5,14857,13 Times Evil,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,6,8423,1913 Massacre,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,7,4083,1967: When LA Wolves conquered the USA,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,8,13930,1968 The Braibanti Trial,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,9,15432,2 Days: Mikey Garcia,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Cosine,10,9385,306 Hollywood,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,1,4632,"""Now I Am Yours""",Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,2,13139,#Aftermetoo,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,3,18924,(In)continente,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,4,11562,101 Body Shocks,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,5,14857,13 Times Evil,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,6,8423,1913 Massacre,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,7,4083,1967: When LA Wolves conquered the USA,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,8,13930,1968 The Braibanti Trial,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,9,15432,2 Days: Mikey Garcia,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Jaccard,10,9385,306 Hollywood,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,1,4632,"""Now I Am Yours""",Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,2,13139,#Aftermetoo,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,3,18924,(In)continente,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,4,11562,101 Body Shocks,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,5,14857,13 Times Evil,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,6,8423,1913 Massacre,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,7,4083,1967: When LA Wolves conquered the USA,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,8,13930,1968 The Braibanti Trial,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,9,15432,2 Days: Mikey Garcia,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Dice,10,9385,306 Hollywood,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,1,4632,"""Now I Am Yours""",Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,2,13139,#Aftermetoo,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,3,18924,(In)continente,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,4,11562,101 Body Shocks,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,5,14857,13 Times Evil,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,6,8423,1913 Massacre,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,7,4083,1967: When LA Wolves conquered the USA,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,8,13930,1968 The Braibanti Trial,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,9,15432,2 Days: Mikey Garcia,Documentary,1.0,,1413
+电影类型,1940,The Seven Tapes,Hamming,10,9385,306 Hollywood,Documentary,1.0,,1413
+电影类型,3950,Olio for Jasper,Cosine,1,10856,40.mov,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,2,10975,"64,000,000 Years Ago",Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,3,12125,A Christmas Carol,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,4,457,A Cow's Tale,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,5,996,A Goat's Spell,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,6,12842,A Long Protracted Scene of an Accident,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,7,2687,A Spanish Twist,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,8,16673,A Terrible Hullabaloo,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,9,6444,Acid,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Cosine,10,15832,Act,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,1,10856,40.mov,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,2,10975,"64,000,000 Years Ago",Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,3,12125,A Christmas Carol,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,4,457,A Cow's Tale,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,5,996,A Goat's Spell,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,6,12842,A Long Protracted Scene of an Accident,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,7,2687,A Spanish Twist,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,8,16673,A Terrible Hullabaloo,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,9,6444,Acid,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Jaccard,10,15832,Act,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,1,10856,40.mov,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,2,10975,"64,000,000 Years Ago",Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,3,12125,A Christmas Carol,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,4,457,A Cow's Tale,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,5,996,A Goat's Spell,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,6,12842,A Long Protracted Scene of an Accident,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,7,2687,A Spanish Twist,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,8,16673,A Terrible Hullabaloo,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,9,6444,Acid,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Dice,10,15832,Act,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,1,10856,40.mov,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,2,10975,"64,000,000 Years Ago",Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,3,12125,A Christmas Carol,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,4,457,A Cow's Tale,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,5,996,A Goat's Spell,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,6,12842,A Long Protracted Scene of an Accident,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,7,2687,A Spanish Twist,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,8,16673,A Terrible Hullabaloo,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,9,6444,Acid,Animation,1.0,,198
+电影类型,3950,Olio for Jasper,Hamming,10,15832,Act,Animation,1.0,,198
+电影类型,17131,Walk Around the Block with Barney,Cosine,1,19028,A Plumm Summer,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,2,9914,Captain Bimse,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,3,151,De Familie Slim,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,4,16970,Goldy: The Last of the Golden Bears,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,5,15737,King Brot,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,6,16126,King of the Grizzlies,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,7,19239,Midnight Sun,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,8,19358,Moosie,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,9,6539,Baran and the Native,Adventure | Romance | Family,0.8164965510368347,,8
+电影类型,17131,Walk Around the Block with Barney,Cosine,10,9374,Doraemon: The New Record of Nobita's Spaceblazer,Family | Adventure | Animation,0.8164965510368347,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,1,19028,A Plumm Summer,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,2,9914,Captain Bimse,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,3,151,De Familie Slim,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,4,16970,Goldy: The Last of the Golden Bears,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,5,15737,King Brot,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,6,16126,King of the Grizzlies,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,7,19239,Midnight Sun,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,8,19358,Moosie,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,9,6539,Baran and the Native,Adventure | Romance | Family,0.6666666865348816,,8
+电影类型,17131,Walk Around the Block with Barney,Jaccard,10,9374,Doraemon: The New Record of Nobita's Spaceblazer,Family | Adventure | Animation,0.6666666865348816,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,1,19028,A Plumm Summer,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,2,9914,Captain Bimse,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,3,151,De Familie Slim,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,4,16970,Goldy: The Last of the Golden Bears,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,5,15737,King Brot,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,6,16126,King of the Grizzlies,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,7,19239,Midnight Sun,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,8,19358,Moosie,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,9,6539,Baran and the Native,Adventure | Romance | Family,0.800000011920929,,8
+电影类型,17131,Walk Around the Block with Barney,Dice,10,9374,Doraemon: The New Record of Nobita's Spaceblazer,Family | Adventure | Animation,0.800000011920929,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,1,19028,A Plumm Summer,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,2,9914,Captain Bimse,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,3,151,De Familie Slim,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,4,16970,Goldy: The Last of the Golden Bears,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,5,15737,King Brot,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,6,16126,King of the Grizzlies,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,7,19239,Midnight Sun,Adventure | Family,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,8,19358,Moosie,Family | Adventure,1.0,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,9,9686,A Calling of Courage,Family,0.9473684430122375,,8
+电影类型,17131,Walk Around the Block with Barney,Hamming,10,9753,Amazing Establishment,Family,0.9473684430122375,,8

@@ -1,0 +1,11 @@
+﻿参数,取值
+文本清洗,TextCleaner（HTML、URL、空白、小写）
+文本特征,"Word(1,2)+Char_wb(3,5) TF-IDF，80,000维"
+特征选择,"Chi-square SelectKBest，50,000维"
+分类模型,ComplementNB
+alpha,0.2
+分类阈值,0.561073987308891
+OOF_F1,0.4798984341933786
+OOF_PR_AUC,0.43216731041576306
+训练时间(秒),14.68
+预测时间(秒),2.721

@@ -1,0 +1,171 @@
+﻿,类型A,类型B,共现电影数量
+34,Comedy,Drama,759
+37,Drama,Romance,696
+35,Comedy,Romance,422
+18,Crime,Drama,386
+13,Drama,Thriller,369
+14,Horror,Thriller,288
+47,Animation,Comedy,270
+3,Action,Drama,258
+43,Drama,TV Movie,238
+53,Comedy,Horror,222
+39,Documentary,Music,206
+17,Drama,History,202
+40,Crime,Thriller,202
+60,Comedy,Family,198
+6,Drama,Family,195
+52,Drama,Mystery,190
+23,Action,Adventure,186
+126,Action,Thriller,184
+24,Action,Comedy,181
+10,Mystery,Thriller,168
+67,Animation,Family,161
+12,Drama,Horror,160
+111,Action,Crime,156
+21,Comedy,Music,147
+1,Documentary,History,142
+73,Drama,Music,142
+87,Adventure,Drama,138
+49,Comedy,Fantasy,134
+7,Drama,Fantasy,134
+58,Comedy,TV Movie,133
+55,Action,Science Fiction,133
+33,Comedy,Crime,127
+5,Drama,War,127
+27,Adventure,Comedy,124
+85,Horror,Mystery,123
+62,Crime,Mystery,112
+72,Drama,Science Fiction,109
+103,Animation,Drama,105
+74,Adventure,Fantasy,100
+54,Comedy,Science Fiction,99
+80,Documentary,TV Movie,98
+38,Horror,Science Fiction,98
+93,Comedy,Thriller,95
+51,Adventure,Family,88
+81,Animation,Fantasy,87
+68,Animation,Science Fiction,86
+89,Adventure,Animation,85
+8,Family,Fantasy,80
+31,Science Fiction,Thriller,79
+57,Action,Fantasy,77
+45,Documentary,Drama,74
+125,Adventure,Science Fiction,74
+30,Comedy,Documentary,73
+44,Romance,TV Movie,72
+71,Action,Horror,71
+76,Fantasy,Horror,69
+117,Music,Romance,68
+79,Comedy,Mystery,59
+16,History,War,59
+56,Action,Romance,56
+11,TV Movie,Thriller,56
+59,Animation,Documentary,53
+15,Documentary,War,53
+95,Action,Animation,53
+70,Crime,TV Movie,52
+36,Crime,Romance,50
+90,Fantasy,Science Fiction,48
+102,Family,TV Movie,47
+65,Fantasy,Romance,46
+91,Drama,Western,45
+41,Romance,Thriller,45
+86,Crime,Horror,44
+46,Animation,Music,42
+130,Adventure,Thriller,40
+116,Family,Romance,39
+124,Animation,Horror,37
+88,Adventure,Romance,36
+97,Music,TV Movie,35
+9,Mystery,TV Movie,34
+26,Action,History,34
+61,Family,Music,33
+108,Romance,Science Fiction,31
+135,Action,Western,31
+4,Action,War,31
+19,Crime,Documentary,30
+128,Fantasy,Music,30
+142,Adventure,Crime,28
+113,Horror,Romance,28
+82,History,TV Movie,28
+120,Action,Mystery,27
+63,Action,Family,27
+48,Animation,Romance,27
+123,Mystery,Science Fiction,27
+104,Horror,TV Movie,27
+77,History,Romance,26
+28,Adventure,Documentary,26
+75,Adventure,Horror,25
+132,Comedy,Western,24
+105,Science Fiction,TV Movie,23
+114,Fantasy,Thriller,23
+99,Action,TV Movie,23
+66,Mystery,Romance,22
+69,Family,Science Fiction,21
+131,Fantasy,TV Movie,21
+0,Documentary,Family,21
+29,Adventure,History,20
+101,Adventure,TV Movie,20
+136,Adventure,Western,20
+143,History,Thriller,20
+50,Animation,Mystery,20
+121,Adventure,Mystery,18
+20,Comedy,History,17
+64,Fantasy,Mystery,17
+22,History,Music,17
+25,Action,Documentary,16
+42,Documentary,Horror,15
+107,Crime,Science Fiction,15
+96,Romance,War,14
+140,Music,Science Fiction,13
+139,Horror,Music,13
+100,Adventure,Music,13
+141,Animation,TV Movie,12
+84,Fantasy,History,11
+78,Crime,Family,11
+129,Romance,Western,11
+32,Comedy,War,10
+144,Crime,History,10
+109,Adventure,War,10
+115,Animation,History,9
+98,Action,Music,9
+151,Crime,Music,9
+165,Thriller,War,8
+83,TV Movie,War,8
+94,Thriller,Western,8
+92,Animation,War,8
+145,Music,Western,8
+110,Music,Thriller,8
+122,Family,Mystery,8
+2,Family,History,7
+118,Horror,War,7
+119,Science Fiction,War,7
+152,Fantasy,War,6
+147,TV Movie,Western,6
+106,Animation,Crime,6
+146,Documentary,Science Fiction,6
+137,Crime,Western,5
+163,Horror,Western,5
+164,Documentary,Mystery,5
+134,Animation,Thriller,5
+112,History,Horror,4
+133,Family,Horror,4
+127,Crime,Fantasy,4
+148,Documentary,Fantasy,4
+149,Music,Mystery,4
+158,Family,War,4
+153,History,Western,3
+138,Music,War,3
+150,Documentary,Thriller,3
+162,Fantasy,Western,3
+157,Animation,Western,3
+159,Science Fiction,Western,3
+166,Crime,War,3
+154,History,Mystery,2
+161,Documentary,Romance,2
+155,History,Science Fiction,2
+156,Family,Thriller,2
+169,Documentary,Western,2
+168,Mystery,War,2
+160,Mystery,Western,1
+167,Family,Western,1

@@ -1,0 +1,11 @@
+# 系统与临时文件
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+# Python
+__pycache__/
+*.pyc
+# Jupyter
+.ipynb_checkpoints/
+课程报告.docx
